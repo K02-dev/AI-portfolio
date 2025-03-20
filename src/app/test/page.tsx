@@ -1,9 +1,8 @@
 "use client";
+import { Card, Carousel } from "@/components/projects/apple-cards-carousel";
 import Image from "next/image";
-import React from "react";
-import { Carousel, Card } from "@/components/ui/apple-cards-carousel";
 
-export function AppleCardsCarouselDemo() {
+export default function AppleCardsCarouselDemo() {
   const cards = data.map((card, index) => (
     <Card key={card.src} card={card} index={index} layout={true} />
   ));
@@ -21,7 +20,7 @@ export function AppleCardsCarouselDemo() {
 const DummyContent = () => {
   return (
     <>
-      {[...new Array(3).fill(1)].map((_, index) => {
+      {[...new Array(1).fill(1)].map((_, index) => {
         return (
           <div
             key={"dummy-content" + index}
@@ -89,5 +88,3 @@ const data = [
     content: <DummyContent />,
   },
 ];
-
-export default AppleCardsCarouselDemo;
